@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState} from 'react'
 import type {Pose,RouteStep} from '../../../shared/document'
+import {markerOn} from '../../tactile'
 import {drawBand} from '../lib/drawBand'
 import {boxes,columns,gates} from '../model/map'
 export function BandMap({pose,route,delivered}:{pose:Pose;route:RouteStep[];delivered:string[]}) {
@@ -18,9 +19,11 @@ export function BandMap({pose,route,delivered}:{pose:Pose;route:RouteStep[];deli
         {Array.from({length:columns},(_,column)=>{
           const box=boxes.find(item=>item.column===column&&item.lane===lane)
           const gate=gates.find(item=>item.from===column&&item.lane===lane)
+          const marker=markerOn(column,lane)
           const here=pose.column===column&&pose.lane===lane
-          const marker=box?(delivered.includes(box.id)?'✓':box.id):gate?'›':'·'
-          return <span key={column} data-here={here} className={column===0||column===11?'edge':''} style={box?{color:box.color}:undefined}>{here?(pose.facing===1?'▲':'▼'):marker}</span>
+          const label=box?(delivered.includes(box.id)?'✓':box.id):gate?'›':'·'
+          const studs=marker?`${marker.dots.includes('L')?'●':'·'}${marker.dots.includes('R')?'●':'·'}`:''
+          return <span key={column} data-here={here} className={column===0||column===11?'edge':''} style={box?{color:box.color}:undefined} title={marker?marker.notes.join('；'):undefined}>{here?(pose.facing===1?'▲':'▼'):label}{studs&&<em className="studs">{studs}</em>}</span>
         })}
       </div>)}
     </div>

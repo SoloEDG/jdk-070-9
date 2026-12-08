@@ -10,3 +10,17 @@ h2{font-size:15px}.manifest,.gateList{margin-top:15px}.manifest h2{display:flex;
 @media(max-width:510px){.workspace{padding:13px}.walkBar{flex-wrap:wrap}.walkBar p{order:3;width:100%}.viewSlide{bottom:3px}.mapTitle{top:7px;left:8px;right:8px;font-size:11px}aside{grid-template-columns:1fr}.budget{grid-column:auto}}
 
 .plan{position:relative;display:grid;grid-template-columns:34px repeat(12,minmax(0,1fr));gap:2px;padding:3px 15px 13px;font:11px monospace;text-align:center;color:#c0d5f3}.planRow{display:contents}.planRow span{padding:3px 0;background:#24395c}.planRow span:first-child{background:transparent}.planRow .edge{border-color:#a871be;border-style:solid;border-width:0 1px}.planRow [data-here="true"]{background:#45696f;font-weight:bold;color:#c3ffdc}.viewSlide input{max-height:15px}@media(max-width:510px){.plan{padding:3px 7px 8px;grid-template-columns:27px repeat(12,minmax(0,1fr));font-size:9px}}
+
+.plan .studs{display:block;font-style:normal;font-size:8px;letter-spacing:1px;color:var(--mint);line-height:1.1;margin-top:1px}
+.tactile{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:#1d2944;padding:14px 16px 18px}
+.tactileHead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.tabBar{display:flex;gap:6px;flex-wrap:wrap}.tabBar button{padding:6px 12px;font-size:13px}.tabBar button.active{background:var(--mint);color:#172c3c;font-weight:bold;border-color:var(--mint)}
+.tabBody .lead{color:#d5e2fa;font-size:13px;line-height:1.7;margin-bottom:10px}.tabBody .muted{color:var(--muted);font-size:12px;line-height:1.6}
+.tactileTable{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}.tactileTable th{text-align:left;color:var(--muted);font-weight:normal;padding:7px 9px;border-bottom:1px solid var(--line);white-space:nowrap}.tactileTable td{padding:7px 9px;border-bottom:1px solid #2a3a5c;vertical-align:top}.tactileTable small{display:block;color:var(--muted);margin-top:2px}.tactileTable .dots{font-family:monospace;letter-spacing:3px;color:var(--mint);white-space:nowrap}
+.tactileTable tr[data-halted]{background:#3a2b23}.tactileTable tr[data-seam]{background:#2e2547}.warn{color:#f0b67c}.ok{color:var(--mint);font-weight:bold}.fail{color:#ff9d9d;font-weight:bold}
+.status-complete{color:var(--mint)}.status-mud-halt{color:#f0b67c}.status-blocked,.status-lost,.status-exhausted{color:#ff9d9d}
+.badge2{border:1px solid var(--line);border-radius:10px;padding:5px 9px;font-size:12.5px;white-space:nowrap}
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}.toolbar label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}.toolbar select{background:#243353;color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.ambigGroup{margin-top:14px}.ambigGroup h3{font-size:13px;color:#edbffa;margin:0 0 4px;font-weight:normal}
+.crossGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.crossGrid .tactileTable th[colSpan]{text-align:center;color:#ccdcf6;background:#22304e}
+@media(max-width:900px){.crossGrid{grid-template-columns:1fr}}

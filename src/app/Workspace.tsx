@@ -2,6 +2,7 @@ import {BandMap,boxes,budget,gates} from '../features/band'
 import {GateList} from '../features/gates'
 import {Manifest,routeStatus} from '../features/mail'
 import {faceName,RouteReview} from '../features/review'
+import {TactilePanel} from '../features/tactile'
 import {WalkControls} from '../features/walk'
 import {useRoute} from './useRoute'
 export function Workspace() {
@@ -24,5 +25,6 @@ export function Workspace() {
       </aside>
     </div>
     <RouteReview history={route.history} index={index} setIndex={session.setIndex} playing={session.playing} play={session.play}/>
+    <TactilePanel/>
   </main>
 }
